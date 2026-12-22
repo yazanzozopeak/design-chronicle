@@ -3,8 +3,8 @@ import type { Metadata } from "next"
 import { LandingPage } from "@/features/landing/landing-page"
 
 export const metadata: Metadata = {
-  title: "Chronicle: subscription analytics",
-  description: "Frontier, the SaaS landing page that ships with Chronicle, shown selling Chronicle, a fictional subscription analytics product.",
+  title: "ZoZoPeak Studio preview",
+  description: "Branded landing page concept for ZoZoPeak Studio, adapted from the Chronicle template.",
 }
 
 export default function Page() {
