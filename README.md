@@ -37,6 +37,12 @@ pnpm lint
 
 Verification: 87 unit tests passed. The production build generated 35 pages. Chromium checked both pages in both modes for unchanged geometry, text, fonts, and animations; the dashboard chart, CSV export, and mobile landing page were also checked.
 
+## Related ZoZoPeak projects | مشاريع ZoZoPeak المرتبطة
+
+- [Button Evolution — CSS buttons and complete website templates](https://github.com/yazanzozopeak/button-evolution)
+- [Signal — responsive portfolio template](https://github.com/yazanzozopeak/design-signal-public)
+- [Public project directory | دليل جميع المشاريع العامة](https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/PROJECTS.md)
+
 ## Attribution and license
 
 Based on [Chronicle by ShadcnStore](https://github.com/shadcnstore/shadcn-dashboard-landing-template/tree/89c1565641cf0ee75d3ce57592dc863b7bfb541f). The [original MIT license and copyright notice](LICENSE) are retained. The name Chronicle and credit to ShadcnStore are unchanged in the interface. This is an independent color adaptation, not an official ShadcnStore release.
