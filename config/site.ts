@@ -10,7 +10,7 @@ export const SITE: ShellConfig = {
   nav: NAV,
   secondary: SECONDARY_NAV,
   workspaces: [
-    { id: "production", name: BRAND.name, description: "Production", logo: BRAND.mark },
+    { id: "production", name: BRAND.name, description: "Design preview", logo: BRAND.mark },
     { id: "staging", name: `${BRAND.name} Staging`, description: "Sandbox", logo: BRAND.mark },
   ],
   workspaceLabels: { group: "Workspaces", add: "Add workspace" },

@@ -1,4 +1,4 @@
-import { ChronicleMark } from "@/components/chronicle/logo"
+import { ZoZoPeakMark } from "@/components/chronicle/logo"
 
 /**
  * The product's identity, in one place. Every surface (sidebar workspace
@@ -10,12 +10,12 @@ import { ChronicleMark } from "@/components/chronicle/logo"
  * sidebar and the auth pages. Set `show: false` to remove all of them.
  */
 export const BRAND = {
-  name: "Chronicle",
-  tagline: "The admin for your subscription business",
-  mark: ChronicleMark,
+  name: "ZoZoPeak",
+  tagline: "A clear view of your workspace",
+  mark: ZoZoPeakMark,
   credits: {
     show: true,
-    by: "ShadcnStore",
+    by: "ShadcnStore (Chronicle)",
     // Tagged so ShadcnStore can count visits from the credit; change or drop the tags freely.
     // The public demo shares ShadcnStore's analytics, where tags would split the visit, so it links plain.
     href: process.env.NEXT_PUBLIC_DEMO === "1" ? "https://shadcnstore.com" : "https://shadcnstore.com/?utm_source=chronicle&utm_medium=credit&utm_campaign=chronicle",
