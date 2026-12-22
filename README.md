@@ -41,6 +41,8 @@ Verification: 87 unit tests passed. The production build generated 35 pages. Chr
 
 Based on [Chronicle by ShadcnStore](https://github.com/shadcnstore/shadcn-dashboard-landing-template/tree/89c1565641cf0ee75d3ce57592dc863b7bfb541f). The [original MIT license and copyright notice](LICENSE) are retained. The name Chronicle and credit to ShadcnStore are unchanged in the interface. This is an independent color adaptation, not an official ShadcnStore release.
 
+**Contact:** For questions about this color edition, email [support@zozopeak.com](mailto:support@zozopeak.com).
+
 ---
 
 <div dir="rtl">
@@ -68,5 +70,7 @@ Based on [Chronicle by ShadcnStore](https://github.com/shadcnstore/shadcn-dashbo
 نجح **87 اختباراً**، وطلع البناء بـ**35 صفحة**. فحصنا الصفحتين بالوضعين الفاتح والداكن، وتحققنا من ثبات التصميم والنصوص والخطوط والحركة، ومن الرسم البياني وتصدير CSV وعرض صفحة الهبوط على الموبايل.
 
 المصدر هو [Chronicle من ShadcnStore](https://github.com/shadcnstore/shadcn-dashboard-landing-template/tree/89c1565641cf0ee75d3ce57592dc863b7bfb541f). احتفظنا [بترخيص MIT الأصلي وإشعار الحقوق](LICENSE) وباسم Chronicle ونسبة التصميم لـShadcnStore داخل الواجهة. هاي نسخة ألوان مستقلة، مو إصدار رسمي من ShadcnStore.
+
+**التواصل:** للاستفسارات عن نسخة الألوان، راسلنا على [support@zozopeak.com](mailto:support@zozopeak.com).
 
 </div>
