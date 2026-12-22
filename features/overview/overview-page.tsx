@@ -2,7 +2,7 @@
 
 import { CheckCircle2Icon, CreditCardIcon, DownloadIcon, LayersIcon, RefreshCwIcon, UsersIcon, UserPlusIcon } from "lucide-react"
 import Link from "next/link"
-import { useMemo, useState, useSyncExternalStore } from "react"
+import { useMemo, useState } from "react"
 
 import { Button, buttonVariants } from "@/components/ui/button"
 import { DropdownMenuItem } from "@/components/ui/dropdown-menu"
@@ -15,36 +15,25 @@ import { Heatmap } from "@/components/chronicle/heatmap"
 import { downloadCsv } from "@/kit/data/csv"
 import { change, formatMoney, formatNumber, formatPercent } from "@/kit/data/format"
 import { useKitMutation, useList } from "@/kit/data/hooks"
-import { PageHeader } from "@/kit/ui-patterns/page-header"
 import { EmptyState, ErrorState } from "@/kit/ui-patterns/query-state"
 import { PersonAvatar } from "@/components/chronicle/person-avatar"
 import { Segmented } from "@/kit/ui-patterns/segmented"
 import { StatusBadge } from "@/kit/ui-patterns/status-badge"
 import { PeriodHeader, Widget, WidgetHeader, WidgetValue } from "@/kit/widgets/widget"
 import { priceCents } from "@/data/generate"
-import { DATA_NOW, currentTime } from "@/lib/clock"
+import { DATA_NOW } from "@/lib/clock"
 import { adapter, type Resources } from "@/lib/data"
 import { customerAvatarFor } from "@/lib/avatars"
 import { cn } from "@/lib/utils"
 
 import { SIGNUPS_LAST_24H, SIGNUPS_PREVIOUS_24H, USAGE, USAGE_DAYS, USAGE_HOURS } from "./fixed"
 import { monthLabel, overviewMetrics } from "./metrics"
+import { StudioBanner } from "./studio-banner"
 
 const money = (cents: number) => formatMoney(cents, { compact: true })
 /** Whole dollars with separators, as finance teams read MRR: $156,497. */
 const wholeMoney = (cents: number) => `${cents < 0 ? "-" : ""}$${Math.round(Math.abs(cents) / 100).toLocaleString("en-US")}`
 const sum = (values: number[]) => values.reduce((total, value) => total + value, 0)
-
-function useGreeting() {
-  return useSyncExternalStore(
-    () => () => {},
-    () => {
-      const hour = currentTime().getUTCHours()
-      return hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"
-    },
-    () => "Welcome back"
-  )
-}
 
 // ---------------------------------------------------------------------------
 // MRR, the hero
@@ -476,11 +465,10 @@ function UsageWidget() {
 // ---------------------------------------------------------------------------
 
 export function OverviewPage() {
-  const greeting = useGreeting()
   const metrics = useMemo(() => overviewMetrics(workspace(), DATA_NOW), [])
   const exportReport = () =>
     downloadCsv(
-      "chronicle-overview.csv",
+      "zozopeak-sample-overview.csv",
       ["Metric", "Value"],
       [
         ["MRR (USD)", (metrics.mrr.now / 100).toFixed(2)],
@@ -493,16 +481,7 @@ export function OverviewPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <PageHeader
-        // The greeting and two buttons share a row only when there is room for both.
-        className="sm:flex-col sm:items-start lg:flex-row lg:items-end"
-        title={`${greeting}, Maya`}
-        description={
-          <>
-            Tuesday, 20 October 2026 · <span className="font-mono tabular-nums">{formatNumber(metrics.users.active)}</span> active users across{" "}
-            <span className="font-mono tabular-nums">{formatNumber(metrics.accounts.paying)}</span> paying accounts
-          </>
-        }
+      <StudioBanner
         actions={
           <>
             <Button variant="outline" onClick={exportReport}>
