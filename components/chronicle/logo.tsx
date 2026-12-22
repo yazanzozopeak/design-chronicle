@@ -15,3 +15,13 @@ export function ChronicleMark({ className }: { className?: string }) {
     </svg>
   )
 }
+
+/** A small, original ZoZoPeak monogram for this concept, not the company crest. */
+export function ZoZoPeakMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden className={cn("size-4 shrink-0", className)}>
+      <rect width="24" height="24" rx="6.5" className="fill-primary" />
+      <path d="M6.5 7.5h11l-11 9h11" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="stroke-primary-foreground" />
+    </svg>
+  )
+}
