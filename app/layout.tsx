@@ -20,10 +20,10 @@ const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500", "600"],
 const isDemo = process.env.DEMO_BUILD === "1"
 
 export const metadata: Metadata = {
-  title: { default: "Chronicle", template: "%s · Chronicle" },
-  description: "Chronicle, a free admin dashboard built with shadcn/ui, Base UI and Next.js.",
+  title: { default: "ZoZoPeak Studio", template: "%s · ZoZoPeak Studio" },
+  description: "ZoZoPeak Studio, a branded dashboard preview based on Chronicle. All metrics are sample data.",
   // The public demo must never compete with the template's page on shadcnstore.com.
-  robots: isDemo ? { index: false, follow: true } : undefined,
+  robots: { index: false, follow: false },
 }
 
 export const viewport: Viewport = {
@@ -40,7 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <CustomizerScript theme={THEME} />
       </head>
       <body>
-        <ThemeProvider defaultTheme="light">
+        <ThemeProvider defaultTheme="dark">
           <NuqsAdapter>
             <QueryProvider>
               <AppDataProvider>
