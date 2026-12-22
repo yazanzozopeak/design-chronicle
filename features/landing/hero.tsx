@@ -2,7 +2,6 @@ import { ArrowRightIcon, SparklesIcon } from "lucide-react"
 import Link from "next/link"
 
 import { buttonVariants } from "@/components/ui/button"
-import { TRIAL_DAYS } from "@/data/generate"
 import { cn } from "@/lib/utils"
 
 import { DotGrid, Screenshot } from "./section-heading"
@@ -18,29 +17,29 @@ export function Hero() {
         <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
           <a href="#features" className="mb-8 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-1.5 text-sm font-medium text-primary transition-colors hover:bg-primary/10">
             <SparklesIcon className="size-3.5" aria-hidden />
-            New: cohort retention, split by plan
+            ZoZoPeak Studio · Design preview
             <ArrowRightIcon className="size-3.5" aria-hidden />
           </a>
 
           <h1 className="text-4xl font-bold tracking-tight text-balance sm:text-6xl lg:text-7xl">
-            Run your subscription business{" "}
+            See your workspace{" "}
             <span className="bg-linear-to-r from-primary to-primary/60 bg-clip-text text-transparent">from one screen</span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg text-pretty text-muted-foreground sm:text-xl">
-            Chronicle puts revenue, accounts, seats and your team&rsquo;s work side by side: MRR you can reconcile to the cent, the accounts that need you today, and the tasks that fix them.
+            Explore a ZoZoPeak dashboard concept for revenue, activity and accounts, with a matching Arabic overview. All figures in this preview are sample data.
           </p>
 
           <div className="mt-10 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-            <Link href="/sign-up" className={cn(buttonVariants({ size: "lg" }), "h-11 px-5 text-base")}>
-              Start a free trial
+            <Link href="/" className={cn(buttonVariants({ size: "lg" }), "h-11 px-5 text-base")}>
+              Explore the dashboard
               <ArrowRightIcon data-icon="inline-end" />
             </Link>
-            <Link href="/" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 bg-background px-5 text-base")}>
-              Open the live dashboard
+            <Link href="/ar" lang="ar" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 bg-background px-5 text-base")}>
+              المعاينة العربية
             </Link>
           </div>
-          <p className="mt-4 text-sm text-muted-foreground">{TRIAL_DAYS}-day free trial on every plan. No card needed.</p>
+          <p className="mt-4 text-sm text-muted-foreground">Built from the open-source Chronicle template.</p>
         </div>
 
         {/* The demo bar stays out of the way while this is on screen (data-demo-bar-clear, features/demo/demo-chrome.tsx).
