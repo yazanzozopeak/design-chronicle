@@ -24,7 +24,7 @@ export const THEME = defineTheme({
     {
       id: "default",
       name: "Chronicle",
-      swatches: ["oklch(0.515 0.19 263)", "oklch(0.215 0.028 264)", "oklch(0.974 0.006 255)", "oklch(0.62 0.12 228)"],
+      swatches: ["#E69DB2", "#191719", "#F7F6F6", "#522134"],
       radius: "0.625rem",
       light: {},
       dark: {},
