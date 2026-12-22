@@ -30,8 +30,8 @@ describe("Chronicle theme", () => {
   })
 
   it("restyles every surface in globals.css, not only the accent", () => {
-    expect(globals.light).toMatchObject({ background: "oklch(0.974 0.006 255)", primary: "oklch(0.515 0.19 263)", sidebar: "oklch(0.962 0.008 255)", border: "oklch(0.905 0.012 258)" })
-    expect(globals.dark).toMatchObject({ background: "oklch(0.165 0.016 264)", primary: "oklch(0.67 0.16 262)" })
+    expect(globals.light).toMatchObject({ background: "#F3F6FB", primary: "#7A570F", sidebar: "oklch(0.962 0.008 255)", border: "oklch(0.905 0.012 258)" })
+    expect(globals.dark).toMatchObject({ background: "#081A31", primary: "#D4AF37" })
   })
 
   it.each(THEME.presets.map((preset) => [preset.id, preset] as const))("%s keeps the Kit theme contract in both modes", (_, preset) => {
